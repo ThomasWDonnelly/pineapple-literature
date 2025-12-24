@@ -1,0 +1,20 @@
+{
+    "folders": [
+        {
+            "name": "Pineapple Literature",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "hide-files.files": [
+            "**/node_modules/",
+			"**/dist/",
+			"**/build/",
+			"**/logs/",
+			"**/temp/",
+			"**/*.7z",
+			"**/*.rar",
+			"**/*.zip",
+        ]
+    }
+}
